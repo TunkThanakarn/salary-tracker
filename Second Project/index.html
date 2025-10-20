@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tunk's Salary Tracker</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="background-decor">
+  <div class="container">
+    <h1>Tunk's Salary Tracker</h1>
+
+    <div class="salary-section">
+      <input type="number" id="salary" placeholder="เงินเดือนของคุณ">
+      <button id="set-salary-btn">ตั้งค่าเงินเดือน</button>
+    </div>
+
+    <div class="input-section">
+      <input type="text" id="expense-name" placeholder="ชื่อรายการ">
+      <input type="number" id="expense-amount" placeholder="จำนวนเงิน">
+      <button id="add-btn">เพิ่มรายการ</button>
+    </div>
+
+    <h2>รายการค่าใช้จ่าย</h2>
+    <ul id="expense-list"></ul>
+
+    <h2>เงินเหลือ: <span id="remaining">0</span> บาท</h2>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
